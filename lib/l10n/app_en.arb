@@ -1,0 +1,252 @@
+{
+  "@@locale": "en",
+  "appName": "Pawdoku",
+  "appTagline": "Cute Territory Brain Game",
+  "play": "Play",
+  "continueLevel": "Continue Level {level}",
+  "@continueLevel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "levels": "Levels",
+  "settings": "Settings",
+  "cleared": "Cleared",
+  "streak": "Streak",
+  "wins": "Wins",
+  "levelLabel": "Level {level}",
+  "@levelLabel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "scoreLabel": "Score {score}",
+  "@scoreLabel": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "ruleColor": "1 Cat per color",
+  "ruleRowCol": "1 Cat per column and row",
+  "ruleTouch": "Cats cannot touch",
+  "tutorialWelcomeTitle": "Welcome to Pawdoku",
+  "tutorialWelcomeBody": "Place cats with simple territory rules. A quick tutorial will walk you through the board.",
+  "tutorialWelcomeCta": "Show me how",
+  "leavePuzzle": "Leave puzzle?",
+  "leaveProgress": "Progress on this attempt will be lost.",
+  "stay": "Stay",
+  "leave": "Leave",
+  "gotIt": "Got it!",
+  "wellDone": "Well done!",
+  "onlyOneCatPer": "Only one cat per ",
+  "color": "color",
+  "doubleTap": "Double-tap",
+  "toPlaceCat": " to place the cat on a cell.",
+  "tryGlowingCell": "Try it on the glowing cell",
+  "nice": "Nice! ",
+  "catsCantSame": "Cats can't be in the ",
+  "sameRowCol": "same row or column",
+  "tapEmptyExclude": "Tap empty cells to exclude them.",
+  "noCatsCanBe": "No cats can be ",
+  "adjacent": "adjacent",
+  "toEachOther": " to each other.",
+  "tapGlowingExclude": "Tap the glowing cells to exclude them.",
+  "findThe": "Find the ",
+  "last": "last",
+  "catsExclaim": " cats!",
+  "toPlaceACat": " to place a cat",
+  "catsPlaced": "{placed}/{total} cats placed",
+  "@catsPlaced": {
+    "placeholders": {
+      "placed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "excellentMastered": "Excellent! You've mastered the rules!",
+  "startGame": "Start Game",
+  "outOfFish": "Out of Fish",
+  "everyMoveCounts": "Every move counts —\ntry again!",
+  "tryAgain": "Try Again",
+  "home": "Home",
+  "surgical": "Surgical",
+  "precisionZero": "Precision logic with absolutely\nzero mistakes!",
+  "crackedLevel": "You cracked Level {level}\nwith style!",
+  "@crackedLevel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "purrfect": "Purrfect!",
+  "brilliant": "Brilliant!",
+  "clawtastic": "Clawtastic!",
+  "meowvelous": "Meowvelous!",
+  "replay": "Replay",
+  "continueBtn": "Continue",
+  "dailyStreak": "Daily Streak",
+  "currentStreak": "Current Streak",
+  "bestStreak": "Best Streak: {best}",
+  "@bestStreak": {
+    "placeholders": {
+      "best": {
+        "type": "int"
+      }
+    }
+  },
+  "tapTheSun": "Tap the sun, spark your streak!",
+  "chooseLanguage": "Choose your language",
+  "languageSubtitle": "You can change this later in Settings.",
+  "confirmLanguage": "Continue",
+  "howToPlay": "How to play",
+  "replayTutorial": "Replay beginner tutorial",
+  "howToPlayBody": "Double-tap to place a cat. Single-tap to mark an X. You have 3 fish — wrong guesses cost one! Use hints and undo from the buttons below the board.",
+  "findTheCats": "Find the Cats",
+  "cuteAndFun": "Cute and Fun",
+  "language": "Language",
+  "coachDoubleTap": "Double-tap a tile to place a cat",
+  "coachMarkX": "Tap once to mark an X",
+  "coachNoTouch": "Cats need space — they cannot touch!",
+  "skip": "Skip",
+  "back": "Back",
+  "dayFri": "FRI",
+  "daySat": "SAT",
+  "daySun": "SUN",
+  "dayMon": "MON",
+  "dayTue": "TUE",
+  "dayWed": "WED",
+  "dayThu": "THU",
+  "paused": "Paused",
+  "resume": "Resume",
+  "restart": "Restart",
+  "statistics": "Statistics",
+  "newBestScore": "New best score!",
+  "newBestTime": "New best time!",
+  "timeStat": "Time {time}",
+  "@timeStat": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "scoreStat": "Score {score}",
+  "@scoreStat": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "losses": "Losses",
+  "perfects": "Perfects",
+  "playTime": "Play time",
+  "achievements": "Achievements",
+  "bestScoresTitle": "Best scores",
+  "achFirstWin": "First Win",
+  "achFirstWinSub": "Clear your first level",
+  "achPerfect": "Perfect Clear",
+  "achPerfectSub": "Finish with all fish remaining",
+  "achStreak3": "On a Roll",
+  "achStreak3Sub": "3-day daily streak",
+  "achStreak7": "Week of Whiskers",
+  "achStreak7Sub": "7-day daily streak",
+  "achLevels10": "Cat Cadet",
+  "achLevels10Sub": "Clear 10 levels",
+  "achLevels25": "Paw Pro",
+  "achLevels25Sub": "Clear 25 levels",
+  "achNoHints": "Pure Logic",
+  "achNoHintsSub": "Win a level without hints",
+  "locked": "Locked",
+  "pause": "Pause",
+  "share": "Share",
+  "resumePuzzle": "Resume",
+  "skipForNow": "Skip for now",
+  "remindDaily": "Remind me daily",
+  "muteAll": "Mute all",
+  "musicLabel": "Music",
+  "soundEffects": "Sound effects",
+  "hapticsLabel": "Haptic feedback",
+  "highlightRules": "Highlight rules",
+  "confirmLeave": "Confirm before leaving",
+  "privacyPolicy": "Privacy Policy",
+  "support": "Support",
+  "streakReminders": "Streak reminders",
+  "offlinePack": "Offline puzzle pack",
+  "shareWinText": "I cleared Pawdoku Level {level} with score {score} in {time}! Can you beat me?",
+  "@shareWinText": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      },
+      "score": {
+        "type": "int"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "muteAllSubtitle": "Silence music and sound effects",
+  "musicSubtitle": "Cozy looping background tracks",
+  "sfxSubtitle": "Taps, placements, wins, and mistakes",
+  "hapticsSubtitle": "Vibrate on moves and mistakes",
+  "highlightRulesSubtitle": "Outline the relevant rule card",
+  "streakRemindersSubtitle": "Daily nudge around 7 PM",
+  "undo": "Undo",
+  "hint": "Hint",
+  "watchAdForHint": "Watch ad for hint",
+  "watchAdForHintTitle": "Need a hint?",
+  "watchAdForHintBody": "Watch a short ad to unlock one extra hint for this puzzle.",
+  "watchAdForUndo": "Watch ad for undo",
+  "watchAdForUndoTitle": "Need an undo?",
+  "watchAdForUndoBody": "Watch a short ad to unlock one extra undo for this puzzle.",
+  "watchAd": "Watch ad",
+  "adNotReady": "Ad isn’t ready yet. Try again in a moment.",
+  "extraHintGranted": "Extra hint unlocked!",
+  "extraUndoGranted": "Extra undo unlocked!",
+  "cancel": "Cancel",
+  "levelStartMessage": "Level {level}",
+  "@levelStartMessage": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "cellCatSemantic": "Cat placed. Double tap to remove.",
+  "cellBlockedSemantic": "Marked empty. Tap to clear.",
+  "cellEmptySemantic": "Empty tile. Tap for X, double tap for cat.",
+  "streakNotifTitle": "Daily Streak",
+  "streakNotifBody": "Keep your streak going — claim today's check-in!",
+  "streakNotifChannel": "Streak reminders",
+  "continueShortcut": "Continue",
+  "streakShortcut": "Daily Streak",
+  "contactSupport": "Email support",
+  "gameCenterLeaderboards": "Leaderboards",
+  "gameCenterAchievements": "Game Center Achievements",
+  "gameCenterSubtitle": "Compare scores with friends via Game Center",
+  "privacyPolicyBody": "Pawdoku is an offline-first puzzle game that includes optional advertising.\n\nData we store on your device\n• Game progress, settings, language, and optional mid-level session saves using on-device storage.\n• Achievement and streak information.\n\nAdvertising (Google AdMob)\n• Pawdoku shows banner, interstitial, rewarded, and app-open ads via Google AdMob.\n• Google and its partners may collect device identifiers (such as IDFA on iOS when you allow tracking), advertising data, and interaction data to serve and measure ads, including personalized ads where permitted.\n• In regions that require it, we present a consent form (UMP). On iOS you may also see Apple’s App Tracking Transparency prompt.\n• You can change tracking permission in system Settings. Limited or non-personalized ads may still be shown when tracking is declined or consent is not granted.\n• Learn more in Google’s advertising policies and privacy resources: https://policies.google.com/privacy\n\nOptional Game Center\n• If you are signed into Game Center (or Play Games on Android), Pawdoku may sync progress, unlock achievements, and submit leaderboard scores through Apple or Google. You can manage Game Center in system Settings. Play works fully offline without signing in.\n\nOptional notifications\n• If you enable streak reminders, the app may schedule a local notification on your device. These notifications are created locally and are not sent through our servers. You can turn them off anytime in Settings.\n\nWhat we do not do\n• We do not require an account to play.\n• We do not sell your data.\n• We do not collect precise location, contacts, photos, or microphone data.\n\nSharing\n• If you use Share, content you choose is sent through the system share sheet to apps you select.\n• If you contact support by email, your message is handled by your mail provider.\n\nChildren\n• Pawdoku is suitable for general audiences and does not knowingly collect personal information from children beyond what advertising partners may process under applicable law and your choices.\n\nChanges\n• We may update this policy when the app changes. The in-app policy always reflects the current version.\n\nContact\n• Use Support in Settings to reach us by email.",
+  "loadError": "Could not load your progress. Starting fresh.",
+  "levelsClearedCount": "{cleared} of {total} cleared",
+  "@levelsClearedCount": {
+    "placeholders": {
+      "cleared": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

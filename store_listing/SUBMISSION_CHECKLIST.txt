@@ -1,0 +1,30 @@
+Pawdoku v1.0.0 (build 3) — App Store resubmission checklist
+===========================================================
+
+FIXES FOR AUG 5, 2026 REJECTION
+-------------------------------
+[x] Guideline 2.1 ATT: fixed in code (splash, after UI active) — ship build 3
+[ ] Guideline 1.5 Support URL — BLOCKER until page has contact content
+    URL: https://sites.google.com/view/pawdokusuppor/home
+    As of last check the page was EMPTY (title only).
+    Paste store_privacy/google_sites_support_embed.html via Embed → Publish
+    Then open in Safari and confirm mailto:lhnitismail@gmail.com works
+    App Store Connect → App Information → Support URL = that URL
+[ ] App Privacy still declares Tracking = Yes (AdMob)
+[ ] Privacy Policy URL still points to hosted privacy_policy.html
+
+APP STORE CONNECT
+-----------------
+Name: Pawdoku: Cat Logic Puzzle
+Bundle ID: com.ismaillahniti.PawdokuCatLogicPuzzle
+Support URL: https://sites.google.com/view/pawdokusuppor/home
+Version: 1.0.0  Build: 3  Team: U3P39736M3
+
+ARCHIVE
+-------
+[ ] Xcode: ios/Runner.xcworkspace
+[ ] Destination: Any iOS Device (arm64)
+[ ] Product → Archive
+[ ] Distribute → App Store Connect → Upload
+[ ] Attach build 3 → Submit for Review
+[ ] Review Notes: ATT appears on splash after fresh install
